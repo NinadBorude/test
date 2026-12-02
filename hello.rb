@@ -1,2 +1,2 @@
 puts "Hello"
-puts "Hi again"
+puts "Hi"
