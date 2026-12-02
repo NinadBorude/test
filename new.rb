@@ -1,4 +1,4 @@
-puts "Hi lol"
+puts "Hi"
 arr = []
 num = 4
 while num>0
